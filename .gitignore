@@ -1,0 +1,104 @@
+# ==========================================
+# Python 专属忽略规则
+# ==========================================
+
+# 字节码编译文件和缓存目录
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# C 扩展编译产物（常见于需要编译安装的库）
+*.pyd
+
+# 分发/打包生成的文件夹和文件
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# PyInstaller 打包生成的临时文件
+*.manifest
+*.spec
+
+# 安装日志
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ==========================================
+# 环境变量与敏感数据 (非常重要！)
+# ==========================================
+
+# .env 文件通常包含数据库密码、API 密钥等敏感信息
+# .env
+# .env.local
+# .env.*.local
+# 建议保留一个不包含真实信息的示例文件供团队参考
+# !.env.example 
+
+# ==========================================
+# 虚拟环境与依赖管理工具
+# ==========================================
+
+# 常见的虚拟环境目录名
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook 的虚拟环境
+.ipython
+
+# Poetry 依赖管理
+poetry.lock
+.pypoetry/
+
+# Pipenv 依赖管理
+Pipfile.lock
+
+# Hatch 虚拟环境
+.hatch/
+
+# ==========================================
+# 测试与代码覆盖率报告
+# ==========================================
+
+# pytest 缓存
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# mypy 类型检查缓存
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ==========================================
+# 操作系统与编辑器通用文件
+# ==========================================
+
+# macOS 系统文件
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows 系统文件
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# VS Code 编辑器配置
+.vscode/
+*.code-workspace
+
+# IntelliJ IDEA / PyCharm 等 JetBrains 编辑器配置
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook  checkpoints
+.ipynb_checkpoints
